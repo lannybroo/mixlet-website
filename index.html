@@ -151,11 +151,32 @@
         <dd>There are some great ones, and they each make different trade‑offs:
           <ul>
             <li><a href="https://sozercan.github.io/kaset/">Kaset</a> is a beautiful native SwiftUI app with synced lyrics, an equalizer, Apple Intelligence features, and YouTube videos too. Free and open source.</li>
+            <li><a href="https://mooziac.pages.dev">Mooziac</a> is a native menu bar player that mixes YouTube Music with your local music files, plus synced lyrics, a video window, and a clever trackpad‑edge volume gesture. Free and open source.</li>
             <li><a href="https://github.com/pear-devs/pear-desktop">Pear Desktop</a> is open source and endlessly customizable with plugins, on Mac, Windows, and Linux.</li>
             <li><a href="https://github.com/ytmdesktop/ytmdesktop">YouTube Music Desktop App</a> is open source and cross‑platform, with Discord and Last.fm integration.</li>
             <li><a href="https://youtube-music.app">YTMDesktop2</a> is open source and cross‑platform, with a tray player, synced lyrics, Discord and Last.fm, and Stream Deck support.</li>
           </ul>
-          Mixlet's niche is small and quiet: a mini player first, under 1% CPU, and a Mac App Store app that's sandboxed, reviewed by Apple, and updates itself. If you want lyrics, plugins, Discord, or videos, one of the others may suit you better.</dd>
+          <div class="compare" role="region" aria-label="Comparison of YouTube Music apps for Mac" tabindex="0">
+            <table>
+              <thead>
+                <tr><th scope="col"></th><th scope="col">Mixlet</th><th scope="col">Kaset</th><th scope="col">Mooziac</th><th scope="col">Pear Desktop</th><th scope="col">YTMDesktop</th><th scope="col">YTMDesktop2</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Focus</th><td>Mini player</td><td>Music + video</td><td>Music + files</td><td>Plugins</td><td>Integrations</td><td>Streamer tools</td></tr>
+                <tr><th scope="row">Built with</th><td>Native</td><td>Native</td><td>Native</td><td>Electron</td><td>Electron</td><td>Electron</td></tr>
+                <tr><th scope="row">Size</th><td>4 MB</td><td>17 MB</td><td>17 MB</td><td>121 MB</td><td>118 MB</td><td>155 MB</td></tr>
+                <tr><th scope="row">Runs on</th><td>Mac</td><td>Mac</td><td>Mac</td><td>Mac/Win/Linux</td><td>Mac/Win/Linux</td><td>Mac/Win/Linux</td></tr>
+                <tr><th scope="row">Mac App Store</th><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+                <tr><th scope="row">Notarized</th><td>Via App Store</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+                <tr><th scope="row">Sandboxed</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+                <tr><th scope="row">Open source</th><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                <tr><th scope="row">Small player</th><td>Floating</td><td>Mini</td><td>Menu bar</td><td>Plugin</td><td>Pinned</td><td>Tray</td></tr>
+                <tr><th scope="row">Synced lyrics</th><td>No</td><td>Yes</td><td>Yes</td><td>Plugin</td><td>Yes</td><td>Yes</td></tr>
+                <tr><th scope="row">Discord / Last.fm</th><td>No</td><td>Last.fm</td><td>Discord</td><td>Plugins</td><td>Yes</td><td>Yes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          Mixlet's niche is small and quiet: a mini player first, under 1% CPU, about 4&nbsp;MB, and a Mac App Store app that's sandboxed, reviewed by Apple, and updates itself. It's made for people who already pay for YouTube Premium and just want their music, so it's not a video player, on purpose. Mixlet plays by YouTube's rules, so it should keep working as long as YouTube Music does. If you want lyrics, plugins, Discord, videos, or your local files, one of the others may suit you better.</dd>
 
         <dt>Is this a Google thing?</dt>
         <dd>No. Mixlet is an independent Mac app that wraps YouTube Music's web player. I'm not affiliated with Google, and Google does not endorse Mixlet. If that's ever a problem, I'll take it down. No hard feelings. For data handling details, see the <a href="privacy/">Privacy Policy</a>.</dd>
