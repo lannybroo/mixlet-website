@@ -159,15 +159,30 @@ h2 {
   color: var(--muted);
 }
 
+/* Grouped like the app's menus; the columns wrap to one on narrow screens. */
+.shortcut-menus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-left: 30px;
+}
+
+.shortcut-column {
+  flex: 0 1 250px;
+}
+
+.shortcut-menu h3 {
+  margin: 14px 0 0;
+  font-size: 1em;
+  color: var(--accent);
+}
+
 .shortcuts ul {
   list-style: none;
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   padding: 10px 12px;
   border-radius: 10px;
   background: #efe6d6;
-  max-width: 250px;
-  margin-left: 30px;
-  margin-right: auto;
 }
 
 .shortcuts li {
